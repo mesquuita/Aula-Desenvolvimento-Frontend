@@ -1,0 +1,39 @@
+form {
+max-width: 400px;
+margin: 20px auto;
+padding: 20px;
+background:#fff;
+border-radius: 8px;
+box-shadow: 0 8px 15px rgba(0,0,6);
+    
+}
+input, textarea, select{
+width: 100px;
+padding: 10px;
+margin-top: 15px;
+border: 1px solid #ccc;
+border-radius: 4px;
+box-sizing: border-box;
+transition: border-color 0.3;
+}
+input:focus{
+border-color: #007bff;
+outline: none;
+
+    
+}
+button{
+width: 100%;
+padding: 10px;
+background-color: #007bff;
+color: white;
+border: none;
+cursor: pointer;
+font-size: 16px;
+transition: background-color 0.8s;
+    
+}
+
+button:hover{
+background-color: red;
+}
